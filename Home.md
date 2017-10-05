@@ -10,20 +10,28 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
 ### Requisitos Funcionais
 
-RF01 -
-RF02 -
-RF03 -
-RF04 -
+* RF01 - Cadastro de Projetos;
+* RF02 - Cadastro de Modelo de Dados;
+* RF03 - Cadastro de Telas
+* RF04 - Cadastro de User Stories;
+* RF05 - Cadastro de ALI's;
+* RF05 - Cadastro de AIE's;
+* RF05 - Cadastro de EE's;
+* RF05 - Cadastro de CE's;
+* RF05 - Cadastro de SE's;
 
 ## User Stories e Testes de Aceitação
 
-US01 -
 
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+User Story 01 - Cadastro de Projeto
+
+| US01     |  O analista pode cadastrar um novo projeto com nome e descrição, alterar e pesquisar por qualquer atributo |
+| Requisito(s) envolvidos  |  RF01 |
+|----------|:-------------:|
+|----------|Testes de Aceitação|
+|----------|:-------------:|
+| TA01.1 | Fazer algo! |
+| TA01.2 | Fazer algo! |
 
 US02 -
 
