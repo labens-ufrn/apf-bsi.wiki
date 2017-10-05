@@ -34,4 +34,19 @@ User Story 01 - Cadastro de Projeto
 
 US02 -
 
+{| class="wikitable"
+! colspan="6" style="text-align: center;" | Shopping List
+|-
+| rowspan="2" | Bread & Butter
+| Pie
+| Buns
+| Danish
+| colspan="2" | Croissant
+|-
+| Cheese
+| colspan="2" | Ice cream
+| Butter
+| Yogurt
+|}
+
 US03 - 
