@@ -25,13 +25,13 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
 User Story 01 - Cadastro de Projeto
 
-| US01     |  O analista pode cadastrar um novo projeto com nome e descrição, alterar e pesquisar por qualquer atributo |
+| US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar e pesquisar |
 | Requisito(s) envolvidos  |  RF01 |
-|----------|:-------------:|
+|----------|----------|
 |----------|Testes de Aceitação|
 |----------|:-------------:|
-| TA01.1 | Fazer algo! |
-| TA01.2 | Fazer algo! |
+| TA01.1 | Fazer algo |
+| TA01.2 | Fazer algo |
 
 US02 -
 
