@@ -27,19 +27,22 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
 User Story 01 - Cadastro de Projeto
 
- | US01 | Requisito(s) envolvidos |
+ | US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar. |
  |--------|--------|
- | O analista pode cadastrar um novo projeto com nome e descrição, alterar | RF01 |
+ | Requisito(s) envolvidos | RF01 |
  |  |  |
  | **Testes de Aceitação** | **Descrição do Teste** |
  | TA01.1             | Fazer algo |
  | TA01.2             | Fazer algo |
+ |  |  |
+ | **Tamanho Funcional (PF)** | ... |
+ | **Estimativa Inicial (h)** | ... |
 
 > User Story 02 - Pesquisar e exibir tamanho funcional
 
- | US02 | Requisito(s) envolvidos |
+ | US02 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional |
  |--------|--------|
- | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. | RF01, RF02 |
+ | **Requisito(s) envolvidos** | RF01, RF02 |
  |  |  |
  | **Testes de Aceitação** | **Descrição do Teste** |
  | TA02.1             | Fazer algo |
@@ -47,12 +50,15 @@ User Story 01 - Cadastro de Projeto
  | TA02.3             | Fazer algo |
  | TA02.4             | Fazer algo |
  | TA02.5             | Fazer algo |
+ |  |  |
+ | **Tamanho Funcional (PF)** | ... |
+ | **Estimativa Inicial (h)** | ... |
  
 > User Story 03 - Cadastro de Equipes
 
  | US03 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
  |--------|--------|
- | Requisito(s) envolvidos | RF03, RF04 |
+ | **Requisito(s) envolvidos** | RF03, RF04 |
  |  |  |
  | **Testes de Aceitação** | **Descrição do Teste** |
  | TA03.1             | Fazer algo |
@@ -60,3 +66,6 @@ User Story 01 - Cadastro de Projeto
  | TA03.3             | Fazer algo |
  | TA03.4             | Fazer algo |
  | TA03.5             | Fazer algo |
+ |  |  |
+ | **Tamanho Funcional (PF)** | ... |
+ | **Estimativa Inicial (h)** | ... |
