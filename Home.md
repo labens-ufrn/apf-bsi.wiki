@@ -25,22 +25,19 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
 ## User Stories e Testes de Aceitação
 
- > User Story 01 - Cadastro de Projeto
+User Story 01 - Cadastro de Projeto
 
  | US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar |
- | Requisito(s) envolvidos | RF01 |
- |Testes de Aceitação | Descrição  |
+ | Requisito(s) envolvidos | RF01  |
+ | Testes de Aceitação | Descrição  |
  | TA01.1             | Fazer algo |
  | TA01.2             | Fazer algo |
- | TA01.3             | Fazer algo |
- | TA01.4             | Fazer algo |
- | TA01.5             | Fazer algo |
 
 > User Story 02 - Pesquisar e exibir tamanho funcional
 
  | US02 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
  | Requisito(s) envolvidos | RF01, RF02 |
- |Testes de Aceitação | Descrição  |
+ | Testes de Aceitação | Descrição  |
  | TA02.1             | Fazer algo |
  | TA02.2             | Fazer algo |
  | TA02.3             | Fazer algo |
@@ -51,7 +48,7 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
  | US03 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
  | Requisito(s) envolvidos | RF03, RF04 |
- |Testes de Aceitação | Descrição  |
+ | Testes de Aceitação | Descrição  |
  | TA03.1             | Fazer algo |
  | TA03.2             | Fazer algo |
  | TA03.3             | Fazer algo |
