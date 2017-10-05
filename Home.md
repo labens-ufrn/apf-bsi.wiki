@@ -29,9 +29,9 @@ User Story 01 - Cadastro de Projeto
 
  | US01 | Requisito(s) envolvidos |
  |--------|--------|
- | O analista pode cadastrar um novo projeto com nome e descrição, alterar | RF01  |
- | Testes de Aceitação | Descrição |
- |--------|--------|
+ | O analista pode cadastrar um novo projeto com nome e descrição, alterar | RF01 |
+ |  |  |
+ | **Testes de Aceitação** | **Descrição do Teste** |
  | TA01.1             | Fazer algo |
  | TA01.2             | Fazer algo |
 
