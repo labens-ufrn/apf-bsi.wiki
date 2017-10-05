@@ -31,6 +31,7 @@ User Story 01 - Cadastro de Projeto
  |--------|--------|
  | O analista pode cadastrar um novo projeto com nome e descrição, alterar | RF01  |
  | Testes de Aceitação | Descrição |
+ |--------|--------|
  | TA01.1             | Fazer algo |
  | TA01.2             | Fazer algo |
 
