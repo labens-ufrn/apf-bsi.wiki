@@ -40,7 +40,8 @@ User Story 01 - Cadastro de Projeto
  | US02 | Requisito(s) envolvidos |
  |--------|--------|
  | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. | RF01, RF02 |
- | Testes de Aceitação | Descrição  |
+ |  |  |
+ | **Testes de Aceitação** | **Descrição do Teste** |
  | TA02.1             | Fazer algo |
  | TA02.2             | Fazer algo |
  | TA02.3             | Fazer algo |
@@ -50,8 +51,10 @@ User Story 01 - Cadastro de Projeto
 > User Story 03 - Cadastro de Equipes
 
  | US03 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
+ |--------|--------|
  | Requisito(s) envolvidos | RF03, RF04 |
- | Testes de Aceitação | Descrição  |
+ |  |  |
+ | **Testes de Aceitação** | **Descrição do Teste** |
  | TA03.1             | Fazer algo |
  | TA03.2             | Fazer algo |
  | TA03.3             | Fazer algo |
