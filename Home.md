@@ -27,17 +27,18 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
 User Story 01 - Cadastro de Projeto
 
- | US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar |
+ | US01 | Requisito(s) envolvidos |
  |--------|--------|
- | Requisito(s) envolvidos | RF01  |
+ | O analista pode cadastrar um novo projeto com nome e descrição, alterar | RF01  |
  | Testes de Aceitação | Descrição |
  | TA01.1             | Fazer algo |
  | TA01.2             | Fazer algo |
 
 > User Story 02 - Pesquisar e exibir tamanho funcional
 
- | US02 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
- | Requisito(s) envolvidos | RF01, RF02 |
+ | US02 | Requisito(s) envolvidos |
+ |--------|--------|
+ | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. | RF01, RF02 |
  | Testes de Aceitação | Descrição  |
  | TA02.1             | Fazer algo |
  | TA02.2             | Fazer algo |
