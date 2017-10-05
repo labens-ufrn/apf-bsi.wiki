@@ -11,42 +11,49 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 ### Requisitos Funcionais
 
 * RF01 - Cadastro de Projetos;
-* RF02 - Cadastro de Modelo de Dados;
-* RF03 - Cadastro de Telas
-* RF04 - Cadastro de User Stories;
-* RF05 - Cadastro de ALI's;
-* RF05 - Cadastro de AIE's;
-* RF05 - Cadastro de EE's;
-* RF05 - Cadastro de CE's;
-* RF05 - Cadastro de SE's;
+* RF02 - Calcular o tamanho funcional do projeto;
+* RF03 - Incluir membros da equipe do projeto;
+* RF04 - Alterar membro da equipe do projeto;
+* RF05 - Cadastro de Modelo de Dados;
+* RF06 - Cadastro de Telas
+* RF07 - Cadastro de User Stories;
+* RF08 - Cadastro de ALI's;
+* RF09 - Cadastro de AIE's;
+* RF10 - Cadastro de EE's;
+* RF11 - Cadastro de CE's;
+* RF12 - Cadastro de SE's;
 
 ## User Stories e Testes de Aceitação
 
+ > User Story 01 - Cadastro de Projeto
 
-User Story 01 - Cadastro de Projeto
+ | US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar |
+ | Requisito(s) envolvidos | RF01 |
+ |Testes de Aceitação | Descrição  |
+ | TA01.1             | Fazer algo |
+ | TA01.2             | Fazer algo |
+ | TA01.3             | Fazer algo |
+ | TA01.4             | Fazer algo |
+ | TA01.5             | Fazer algo |
 
- | US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar e pesquisar |
- |----------|----------|
- | Requisito(s) envolvidos  |  RF01 |
- |XXX|Testes de Aceitação|
- | TA01.1 | Fazer algo |
- | TA01.2 | Fazer algo |
+> User Story 02 - Pesquisar e exibir tamanho funcional
 
-US02 -
+ | US02 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
+ | Requisito(s) envolvidos | RF01, RF02 |
+ |Testes de Aceitação | Descrição  |
+ | TA02.1             | Fazer algo |
+ | TA02.2             | Fazer algo |
+ | TA02.3             | Fazer algo |
+ | TA02.4             | Fazer algo |
+ | TA02.5             | Fazer algo |
+ 
+> User Story 03 - Cadastro de Equipes
 
-{| class="wikitable"
-! colspan="6" style="text-align: center;" | Shopping List
-|-
-| rowspan="2" | Bread & Butter
-| Pie
-| Buns
-| Danish
-| colspan="2" | Croissant
-|-
-| Cheese
-| colspan="2" | Ice cream
-| Butter
-| Yogurt
-|}
-
-US03 - 
+ | US03 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
+ | Requisito(s) envolvidos | RF03, RF04 |
+ |Testes de Aceitação | Descrição  |
+ | TA03.1             | Fazer algo |
+ | TA03.2             | Fazer algo |
+ | TA03.3             | Fazer algo |
+ | TA03.4             | Fazer algo |
+ | TA03.5             | Fazer algo |
