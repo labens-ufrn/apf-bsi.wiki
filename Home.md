@@ -1,10 +1,6 @@
 # Documentação do Sistema de Contagem por Análise de Ponto de Função (APF) do BSI.
 
-## Equipe e papéis
-
-## Documento de Visão
-
-### Descrição do Projeto
+## Descrição do Projeto
 
 O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenheiro de software à realizar uma contagem por ponto de função. O sistema permitirá o cadastro de informações da base de dados e das telas das funcionalidade para gerar informações para os conceitos da análise de ponto de função. Os conceitos relacionados com dados são os Arquivos de Lógica Interna (ALI) e os Arquivos de Interface Externa (AIE), e os conceitos relacionados com operações externas a fronteira do sistema são: Entrada Externa (EE), Consulta Externa (CE) e Saída Externa (SE).
 
@@ -25,7 +21,7 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
 ## User Stories e Testes de Aceitação
 
-User Story 01 - Cadastro de Projeto
+### User Story 01 - Cadastro de Projeto
 
  | US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar. |
  |--------|--------|
@@ -38,7 +34,7 @@ User Story 01 - Cadastro de Projeto
  | **Tamanho Funcional (PF)** | ... |
  | **Estimativa Inicial (h)** | ... |
 
-> User Story 02 - Pesquisar e exibir tamanho funcional
+### User Story 02 - Pesquisar e exibir tamanho funcional
 
  | US02 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional |
  |--------|--------|
@@ -54,7 +50,7 @@ User Story 01 - Cadastro de Projeto
  | **Tamanho Funcional (PF)** | ... |
  | **Estimativa Inicial (h)** | ... |
  
-> User Story 03 - Cadastro de Equipes
+### User Story 03 - Cadastro de Equipes
 
  | US03 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional. |
  |--------|--------|
