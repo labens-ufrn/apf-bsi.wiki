@@ -1,4 +1,4 @@
-# Documentação do Sistema de Contagem por Análise de Ponto de Função (APF) do BSI.
+Documentação do Sistema de Contagem por Análise de Ponto de Função (APF) do BSI.
 
 ## Descrição do Projeto
 
