@@ -4,14 +4,19 @@ Apresenta a lista de user stories de forma detalhada e com seus testes de aceita
 
  | US01 | O analista pode cadastrar um novo projeto com nome e descrição, alterar. |
  |--------|--------|
- | Requisito(s) envolvidos | RF01 |
+ | Requisito(s) envolvidos | RF01 - Cadastro de Projeto |
  |  |  |
  | **Testes de Aceitação** | **Descrição do Teste** |
- | TA01.1             | Fazer algo |
- | TA01.2             | Fazer algo |
+ | TA01.1             | Inserir um projeto com dados corretos! Msg: Projeto cadastrado com sucesso. |
+ | TA01.2             | Inserir um projeto com algum dado incorreto! Msg: <campo> incorreto ou obrigatório. |
+ | TA01.3             | Alterar um projeto com dados corretos! Msg: Projeto alterado com sucesso. |
+ | TA01.4             | Alterar um projeto com algum dado incorreto! Msg: <campo> incorreto ou obrigatório. |
+ | TA01.5             | Excluir um projeto com dados corretos! Msg: Projeto excluído com sucesso. |
+ | TA01.6             | Excluir um projeto com algum dado incorreto! Msg: <campo> incorreto ou obrigatório. |
+ | TA01.6             | Consultar todos os projetos ou consultar por algum atributo! |
  |  |  |
  | **Tamanho Funcional (PF)** | ... |
- | **Estimativa Inicial (h)** | ... |
+ | **Estimativa Inicial (h)** | 1h |
 
 ### User Story 02 - Pesquisar e exibir tamanho funcional
 
