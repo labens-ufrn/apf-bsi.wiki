@@ -1,6 +1,16 @@
 
 Definição de datas e atividades do plano de release e do plano de iteração.
 
+## User Story Base - US00
+
+Criação de um User Story base para implementar a arquitetura.
+
+ | US00 | Implementação de um user story que siga a arquitetura e utilize os frameworks necessários. |
+ |--------|--------|
+ | **Gerente** | XXX |
+ | Data de início | 18/10/2017 |
+ | Data de fim | 26/10/2017 |
+
 ## Releases e Iterações
 
 ### Release 01
