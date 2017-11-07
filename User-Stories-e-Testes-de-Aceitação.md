@@ -18,6 +18,24 @@ Apresenta a lista de user stories de forma detalhada e com seus testes de aceita
  | **Tamanho Funcional (PF)** | ... |
  | **Estimativa Inicial (h)** | 1h |
 
+### User Story 02 - Cadastro e Gerenciamento de Usuários
+
+ | US01 | O administrador pode cadastrar e gerenciar usuários. O novo usuário pode fazer seu próprio cadastro. |
+ |--------|--------|
+ | Requisito(s) envolvidos | RF13 - Cadastro de Usuários |
+ |  |  |
+ | **Testes de Aceitação** | **Descrição do Teste** |
+ | TA01.1             | Inserir um usuário com dados corretos! Msg: Usuário cadastrado com sucesso. |
+ | TA01.2             | Inserir um usuário com algum dado incorreto! Msg: <campo> incorreto ou obrigatório. |
+ | TA01.3             | Alterar um usuário com dados corretos! Msg: Usuário alterado com sucesso. |
+ | TA01.4             | Alterar um usuário com algum dado incorreto! Msg: <campo> incorreto ou obrigatório. |
+ | TA01.5             | Excluir um usuário com dados corretos! Um usuário só pode ser excluído pelo administrador Msg: Usuário excluído com sucesso. |
+ | TA01.6             | Excluir um usuário com algum dado incorreto! Msg: <campo> incorreto ou obrigatório. |
+ | TA01.6             | Consultar todos os usuários ou consultar por algum atributo! |
+ |  |  |
+ | **Tamanho Funcional (PF)** | ... |
+ | **Estimativa Inicial (h)** | 1h |
+
 ### User Story 02 - Pesquisar e exibir tamanho funcional
 
  | US02 | O analista pode pesquisar e listar todos os projetos ou selecionar um. Ao pesquisar um projeto é exibido o seu tamanho funcional |
