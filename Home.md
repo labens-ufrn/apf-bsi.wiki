@@ -7,7 +7,7 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 ### Requisitos Funcionais
 
 * RF01 - Cadastro de Projetos;
-* RF02 - Calcular o tamanho funcional do projeto;
+* RF02 - Calcular o tamanho funcional do projeto (Indicativa e estimativa);
 * RF03 - Incluir membros da equipe do projeto;
 * RF04 - Alterar membro da equipe do projeto;
 * RF05 - Cadastro de Modelo de Dados;
@@ -18,3 +18,8 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 * RF10 - Cadastro de EE's;
 * RF11 - Cadastro de CE's;
 * RF12 - Cadastro de SE's;
+* RF13 - Cadastro e Gerenciamento de Usuários;
+
+### Outro Requisitos Desejáveis
+
+*RF - Selecionar Tipo de Contagem
