@@ -22,4 +22,4 @@ O projeto consiste de um sistema para auxiliar o analista de sistemas ou engenhe
 
 ### Outro Requisitos Desejáveis
 
-*RF - Selecionar Tipo de Contagem
+* RF - Selecionar Tipo de Contagem
